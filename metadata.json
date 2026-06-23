@@ -1,0 +1,8 @@
+{
+  "name": "Paws & Tails Chennai",
+  "description": "Find Your Perfect Pet Companion in Chennai. Healthy, vet-checked puppies, kittens, birds, and fish from trusted local breeders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
